@@ -1,0 +1,276 @@
+{
+  "properties": [
+    {
+      "id": "1",
+      "title": "Damac Penthouse",
+      "type": "Villa",
+      "price": 3900000,
+      "currency": "D",
+      "priceLabel": "Onwards",
+      "location": "Murjan 3, Murjan, Jumeirah Beach Residence",
+      "bedrooms": 4,
+      "bathrooms": 6,
+      "area": 6780,
+      "areaUnit": "sqft",
+      "images": [
+        "https://images.pexels.com/photos/106399/pexels-photo-106399.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/1396122/pexels-photo-1396122.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/1115804/pexels-photo-1115804.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/259588/pexels-photo-259588.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/323780/pexels-photo-323780.jpeg?auto=compress&cs=tinysrgb&w=800"
+      ],
+      "imageCount": 10,
+      "description": "It seems like you're looking for a longer version of the it seems like you're looking for a longer version of the overview. Here's an expanded version with more details on the apartment at Luminar Tower 3!",
+      "propertyInfo": {
+        "type": "Apartment",
+        "furnishing": "Semi Furnish",
+        "addedOn": "20 October 2025",
+        "handoverDate": "Q1 2027",
+        "completion": "Under Construction",
+        "developer": "AMS Development",
+        "ownership": "Freehold",
+        "builtUpArea": "NOT PROVIDED",
+        "totalParkingSpaces": "NOT PROVIDED",
+        "totalFloors": "5",
+        "totalBuildingArea": "55,000",
+        "retailCentres": "5",
+        "swimmingPools": "1",
+        "searchId": "K1C1U0",
+        "projectNo": "NOT PROVIDED"
+      },
+      "floorPlans": [
+        "https://images.pexels.com/photos/8293778/pexels-photo-8293778.jpeg?auto=compress&cs=tinysrgb&w=400",
+        "https://images.pexels.com/photos/8293642/pexels-photo-8293642.jpeg?auto=compress&cs=tinysrgb&w=400"
+      ],
+      "areasNearby": [
+        "05 Minutes from Dubai Hills Mall",
+        "12 Minutes from Dubai Marina",
+        "12 Minutes from Mall of the Emirates",
+        "12 Minutes from Meydan Racecourse"
+      ],
+      "amenities": [
+        "Balcony / Terrace",
+        "Balcony / Terrace",
+        "Balcony / Terrace",
+        "Swimming Pool",
+        "Gym / Fitness Center",
+        "Security",
+        "Kids Play Area",
+        "Garden"
+      ],
+      "paymentPlan": {
+        "downPayment": 25,
+        "onCompletion": 60,
+        "startingPrice": "₨ 100,000,000",
+        "handover": "Other"
+      },
+      "mortgage": {
+        "monthly": 4567,
+        "loanPeriod": 25,
+        "downPaymentPercent": 25,
+        "downPayment": 231000,
+        "interestRate": 4
+      }
+    },
+    {
+      "id": "2",
+      "title": "Damac Penthouse",
+      "type": "Villa",
+      "price": 3900000,
+      "currency": "D",
+      "priceLabel": "Onwards",
+      "location": "Murjan 3, Murjan, Jumeirah Beach Residence",
+      "bedrooms": 4,
+      "bathrooms": 6,
+      "area": 6780,
+      "areaUnit": "sqft",
+      "images": [
+        "https://images.pexels.com/photos/1918291/pexels-photo-1918291.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/2581922/pexels-photo-2581922.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/259962/pexels-photo-259962.jpeg?auto=compress&cs=tinysrgb&w=800"
+      ],
+      "imageCount": 8,
+      "description": "Luxury penthouse with stunning city views and modern amenities.",
+      "propertyInfo": {
+        "type": "Apartment",
+        "furnishing": "Fully Furnished",
+        "addedOn": "15 November 2025",
+        "handoverDate": "Q2 2027",
+        "completion": "Under Construction",
+        "developer": "Damac Properties",
+        "ownership": "Freehold",
+        "builtUpArea": "NOT PROVIDED",
+        "totalParkingSpaces": "2",
+        "totalFloors": "5",
+        "totalBuildingArea": "60,000",
+        "retailCentres": "3",
+        "swimmingPools": "2",
+        "searchId": "K2C2U1",
+        "projectNo": "NOT PROVIDED"
+      },
+      "floorPlans": [
+        "https://images.pexels.com/photos/8293778/pexels-photo-8293778.jpeg?auto=compress&cs=tinysrgb&w=400"
+      ],
+      "areasNearby": [
+        "10 Minutes from Dubai Mall",
+        "08 Minutes from Dubai Marina",
+        "15 Minutes from Palm Jumeirah",
+        "20 Minutes from Dubai Airport"
+      ],
+      "amenities": [
+        "Balcony / Terrace",
+        "Swimming Pool",
+        "Gym / Fitness Center",
+        "Security",
+        "Parking",
+        "Garden"
+      ],
+      "paymentPlan": {
+        "downPayment": 20,
+        "onCompletion": 70,
+        "startingPrice": "₨ 95,000,000",
+        "handover": "Q2 2027"
+      },
+      "mortgage": {
+        "monthly": 4567,
+        "loanPeriod": 25,
+        "downPaymentPercent": 25,
+        "downPayment": 231000,
+        "interestRate": 4
+      }
+    },
+    {
+      "id": "3",
+      "title": "Damac Penthouse",
+      "type": "Villa",
+      "price": 3900000,
+      "currency": "D",
+      "priceLabel": "Onwards",
+      "location": "Murjan 3, Murjan, Jumeirah Beach Residence",
+      "bedrooms": 4,
+      "bathrooms": 6,
+      "area": 6780,
+      "areaUnit": "sqft",
+      "images": [
+        "https://images.pexels.com/photos/1643383/pexels-photo-1643383.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/1457842/pexels-photo-1457842.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/2351649/pexels-photo-2351649.jpeg?auto=compress&cs=tinysrgb&w=800"
+      ],
+      "imageCount": 12,
+      "description": "Modern villa with private pool and garden area.",
+      "propertyInfo": {
+        "type": "Villa",
+        "furnishing": "Unfurnished",
+        "addedOn": "01 December 2025",
+        "handoverDate": "Q4 2026",
+        "completion": "Ready",
+        "developer": "Emaar Properties",
+        "ownership": "Freehold",
+        "builtUpArea": "8000",
+        "totalParkingSpaces": "3",
+        "totalFloors": "3",
+        "totalBuildingArea": "70,000",
+        "retailCentres": "4",
+        "swimmingPools": "1",
+        "searchId": "K3C3U2",
+        "projectNo": "EM2025"
+      },
+      "floorPlans": [
+        "https://images.pexels.com/photos/8293778/pexels-photo-8293778.jpeg?auto=compress&cs=tinysrgb&w=400",
+        "https://images.pexels.com/photos/8293642/pexels-photo-8293642.jpeg?auto=compress&cs=tinysrgb&w=400"
+      ],
+      "areasNearby": [
+        "05 Minutes from Dubai Hills Mall",
+        "12 Minutes from Dubai Marina",
+        "12 Minutes from Mall of the Emirates",
+        "12 Minutes from Meydan Racecourse"
+      ],
+      "amenities": [
+        "Balcony / Terrace",
+        "Swimming Pool",
+        "Gym / Fitness Center",
+        "Security",
+        "Kids Play Area",
+        "Garden",
+        "BBQ Area",
+        "Parking"
+      ],
+      "paymentPlan": {
+        "downPayment": 30,
+        "onCompletion": 50,
+        "startingPrice": "₨ 120,000,000",
+        "handover": "Ready"
+      },
+      "mortgage": {
+        "monthly": 4567,
+        "loanPeriod": 25,
+        "downPaymentPercent": 25,
+        "downPayment": 231000,
+        "interestRate": 4
+      }
+    },
+    {
+      "id": "4",
+      "title": "Damac Penthouse",
+      "type": "Villa",
+      "price": 3900000,
+      "currency": "D",
+      "priceLabel": "Onwards",
+      "location": "Murjan 3, Murjan, Jumeirah Beach Residence",
+      "bedrooms": 4,
+      "bathrooms": 6,
+      "area": 6780,
+      "areaUnit": "sqft",
+      "images": [
+        "https://images.pexels.com/photos/323772/pexels-photo-323772.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=800"
+      ],
+      "imageCount": 10,
+      "description": "Elegant penthouse with panoramic views of the city skyline.",
+      "propertyInfo": {
+        "type": "Penthouse",
+        "furnishing": "Semi Furnish",
+        "addedOn": "18 November 2025",
+        "handoverDate": "Q3 2027",
+        "completion": "Under Construction",
+        "developer": "AMS Development",
+        "ownership": "Freehold",
+        "builtUpArea": "NOT PROVIDED",
+        "totalParkingSpaces": "2",
+        "totalFloors": "5",
+        "totalBuildingArea": "55,000",
+        "retailCentres": "5",
+        "swimmingPools": "1",
+        "searchId": "K4C4U3",
+        "projectNo": "NOT PROVIDED"
+      },
+      "floorPlans": [
+        "https://images.pexels.com/photos/8293778/pexels-photo-8293778.jpeg?auto=compress&cs=tinysrgb&w=400"
+      ],
+      "areasNearby": [
+        "05 Minutes from Dubai Hills Mall",
+        "12 Minutes from Dubai Marina",
+        "12 Minutes from Mall of the Emirates"
+      ],
+      "amenities": [
+        "Balcony / Terrace",
+        "Swimming Pool",
+        "Gym / Fitness Center",
+        "Security"
+      ],
+      "paymentPlan": {
+        "downPayment": 25,
+        "onCompletion": 60,
+        "startingPrice": "₨ 100,000,000",
+        "handover": "Other"
+      },
+      "mortgage": {
+        "monthly": 4567,
+        "loanPeriod": 25,
+        "downPaymentPercent": 25,
+        "downPayment": 231000,
+        "interestRate": 4
+      }
+    }
+  ]
+}
